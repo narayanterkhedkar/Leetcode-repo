@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0445-add-two-numbers-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1201-ugly-number-iii) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0021-merge-two-sorted-lists) |
+| [0445-add-two-numbers-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0445-add-two-numbers-ii) |
 ## Design
 |  |
 | ------- |
@@ -150,5 +152,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0394-decode-string) |
+| [0445-add-two-numbers-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0445-add-two-numbers-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
