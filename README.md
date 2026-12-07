@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0503-next-greater-element-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0739-daily-temperatures) |
 | [1352-product-of-the-last-k-numbers](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0739-daily-temperatures) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0456-132-pattern](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0739-daily-temperatures) |
 ## Ordered Set
 |  |
 | ------- |
