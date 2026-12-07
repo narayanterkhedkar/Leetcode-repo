@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0456-132-pattern](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0456-132-pattern) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1357-apply-discount-every-n-orders) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0456-132-pattern) |
 | [1201-ugly-number-iii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Simulation
@@ -153,5 +155,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0394-decode-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0445-add-two-numbers-ii) |
+| [0456-132-pattern](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0456-132-pattern) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0456-132-pattern) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
