@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0394-decode-string) |
+| [0678-valid-parenthesis-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0678-valid-parenthesis-string) |
 | [2409-count-days-spent-together](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3884-first-matching-character-from-both-ends) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0678-valid-parenthesis-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0678-valid-parenthesis-string) |
 | [3665-twisted-mirror-path-count](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0678-valid-parenthesis-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0678-valid-parenthesis-string) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Combinatorics
 |  |
@@ -158,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0503-next-greater-element-ii) |
+| [0678-valid-parenthesis-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0678-valid-parenthesis-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
@@ -168,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0456-132-pattern) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->
