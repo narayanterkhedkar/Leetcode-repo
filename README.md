@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0394-decode-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0678-valid-parenthesis-string) |
+| [0880-decoded-string-at-index](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0880-decoded-string-at-index) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [2409-count-days-spent-together](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0739-daily-temperatures) |
+| [0880-decoded-string-at-index](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0880-decoded-string-at-index) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
