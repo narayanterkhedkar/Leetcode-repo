@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0021-merge-two-sorted-lists) |
 | [0394-decode-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0394-decode-string) |
 | [1922-count-good-numbers](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1922-count-good-numbers) |
+| [2487-remove-nodes-from-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2487-remove-nodes-from-linked-list) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0021-merge-two-sorted-lists) |
 | [0445-add-two-numbers-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0445-add-two-numbers-ii) |
+| [2487-remove-nodes-from-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2487-remove-nodes-from-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0880-decoded-string-at-index](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0880-decoded-string-at-index) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2487-remove-nodes-from-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2487-remove-nodes-from-linked-list) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
@@ -182,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0739-daily-temperatures) |
+| [2487-remove-nodes-from-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2487-remove-nodes-from-linked-list) |
 ## Ordered Set
 |  |
 | ------- |
