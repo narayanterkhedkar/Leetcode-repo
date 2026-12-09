@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0678-valid-parenthesis-string) |
 | [0880-decoded-string-at-index](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0880-decoded-string-at-index) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1003-check-if-word-is-valid-after-substitutions) |
+| [1653-minimum-deletions-to-make-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2409-count-days-spent-together](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0678-valid-parenthesis-string) |
+| [1653-minimum-deletions-to-make-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [3665-twisted-mirror-path-count](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0739-daily-temperatures) |
 | [0880-decoded-string-at-index](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0880-decoded-string-at-index) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1003-check-if-word-is-valid-after-substitutions) |
+| [1653-minimum-deletions-to-make-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2487-remove-nodes-from-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2487-remove-nodes-from-linked-list) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
