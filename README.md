@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0880-decoded-string-at-index](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0880-decoded-string-at-index) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [1844-replace-all-digits-with-characters](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1844-replace-all-digits-with-characters) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2409-count-days-spent-together](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
