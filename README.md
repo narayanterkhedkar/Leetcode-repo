@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2296-design-a-text-editor](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2296-design-a-text-editor) |
 | [2409-count-days-spent-together](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3746-minimum-string-length-after-balanced-removals) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0735-asteroid-collision) |
+| [2296-design-a-text-editor](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2296-design-a-text-editor) |
 | [3360-stone-removal-game](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3847-find-the-score-difference-in-a-game) |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0876-middle-of-the-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1019-next-greater-node-in-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2296-design-a-text-editor](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2296-design-a-text-editor) |
 | [2487-remove-nodes-from-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2487-remove-nodes-from-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -145,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1357-apply-discount-every-n-orders) |
+| [2296-design-a-text-editor](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2296-design-a-text-editor) |
 ## Data Stream
 |  |
 | ------- |
@@ -208,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1019-next-greater-node-in-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1019-next-greater-node-in-linked-list) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2296-design-a-text-editor](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2296-design-a-text-editor) |
 | [2487-remove-nodes-from-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2487-remove-nodes-from-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
@@ -235,4 +240,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3746-minimum-string-length-after-balanced-removals) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [2296-design-a-text-editor](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2296-design-a-text-editor) |
 <!---LeetCode Topics End-->
