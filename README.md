@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1844-replace-all-digits-with-characters](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2409-count-days-spent-together](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3884-first-matching-character-from-both-ends) |
