@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3842-toggle-light-bulbs) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3847-find-the-score-difference-in-a-game) |
+| [3894-traffic-signal-color](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
