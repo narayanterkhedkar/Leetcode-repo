@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3229-minimum-operations-to-make-array-equal-to-target) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2296-design-a-text-editor](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2296-design-a-text-editor) |
 | [2409-count-days-spent-together](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2409-count-days-spent-together) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0160-intersection-of-two-linked-lists) |
 | [1357-apply-discount-every-n-orders](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -270,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Doubly-Linked List
