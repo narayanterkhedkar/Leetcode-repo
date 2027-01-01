@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0278-first-bad-version) |
 | [0456-132-pattern](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0456-132-pattern) |
 | [1201-ugly-number-iii](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -293,4 +294,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/narayanterkhedkar/Leetcode-repo/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
